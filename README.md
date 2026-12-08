@@ -218,6 +218,7 @@ Estou aberto a trocar experiências, colaborar em projetos e conhecer novas opor
 
 | Data | Commits |
 |:----:|:-------:|
+| 2026-12-08 | **0** |
 | 2026-12-07 | **0** |
 | 2026-12-06 | **0** |
 | 2026-12-05 | **0** |
@@ -231,7 +232,6 @@ Estou aberto a trocar experiências, colaborar em projetos e conhecer novas opor
 | 2026-11-27 | **0** |
 | 2026-11-26 | **4** |
 | 2026-11-25 | **1** |
-| 2026-11-24 | **0** |
 
 ### 💜 Commits por dia da semana (últimos 14 dias)
 
