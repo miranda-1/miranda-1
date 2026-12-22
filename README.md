@@ -218,7 +218,8 @@ Estou aberto a trocar experiências, colaborar em projetos e conhecer novas opor
 
 | Data | Commits |
 |:----:|:-------:|
-| 2026-12-21 | **0** |
+| 2026-12-22 | **0** |
+| 2026-12-21 | **6** |
 | 2026-12-20 | **29** |
 | 2026-12-19 | **8** |
 | 2026-12-18 | **0** |
@@ -231,20 +232,19 @@ Estou aberto a trocar experiências, colaborar em projetos e conhecer novas opor
 | 2026-12-11 | **53** |
 | 2026-12-10 | **5** |
 | 2026-12-09 | **21** |
-| 2026-12-08 | **0** |
 
 ### 💜 Commits por dia da semana (últimos 14 dias)
 
 | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **30** | **0** | **40** | **11** | **53** | **51** | **75** |
+| **36** | **0** | **40** | **11** | **53** | **51** | **75** |
 
 <!--COMMITS_TABLE_END-->
 
 
 <!--COMMITS_SUMMARY_START-->
-- **Commits no mês (December/2026)**: **260**
-- **Média diária no mês**: **12.38** commits/dia
+- **Commits no mês (December/2026)**: **266**
+- **Média diária no mês**: **12.09** commits/dia
 - **Total de commits (ano atual)**: **306**
 
 <!--COMMITS_SUMMARY_END-->
