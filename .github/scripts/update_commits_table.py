@@ -1,4 +1,5 @@
-"""Atualiza o gráfico e o resumo de contribuições do README pelo GitHub Actions."""
+"""Publica os commits dos últimos doze meses no perfil."""
+from calendar import monthrange
 from datetime import date, datetime, timedelta
 import json
 import os
@@ -6,132 +7,133 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-QUERY = """
-query Activity($login: String!) {
-  user(login: $login) {
-    contributionsCollection {
-      contributionCalendar {
-        weeks { contributionDays { date contributionCount } }
-      }
-    }
-  }
-}
-"""
-START = "<!--ACTIVITY:START-->"
-END = "<!--ACTIVITY:END-->"
+START, END = "<!--ACTIVITY:START-->", "<!--ACTIVITY:END-->"
+TABLE = "<!--TABELA-->"
+TITLE = "Commits no ano"
 
 
-def fetch_calendar():
-    payload = {"query": QUERY, "variables": {"login": os.getenv("GH_LOGIN", "miranda-1")}}
+def periods(today):
+    """Doze intervalos contíguos de um mês, incluindo hoje, sem sobreposição."""
+    ends = []
+    for back in range(12, -1, -1):
+        year, month = divmod(today.year * 12 + today.month - 1 - back, 12)
+        month += 1
+        last = monthrange(year, month)[1]
+        day = last if today.day == monthrange(today.year, today.month)[1] else min(today.day, last)
+        ends.append(date(year, month, day))
+    return [(a + timedelta(days=1), b) for a, b in zip(ends, ends[1:])]
+
+
+def fetch_counts(ranges):
+    # A consulta pede apenas totais de commits. Uma única chamada para os 12 meses.
+    fields = []
+    for i, (start, end) in enumerate(ranges):
+        fields.append(f'm{i}: contributionsCollection(from: "{start}T00:00:00Z", '
+                      f'to: "{end}T23:59:59Z") {{ totalCommitContributions }}')
+    query = 'query Activity($login: String!) { user(login: $login) { ' + ' '.join(fields) + ' } }'
+    payload = {"query": query, "variables": {"login": os.getenv("GH_LOGIN", "miranda-1")}}
     request = Request("https://api.github.com/graphql", data=json.dumps(payload).encode(),
                       headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
                                "Content-Type": "application/json"})
-    with urlopen(request, timeout=30) as response:
+    with urlopen(request, timeout=60) as response:
         data = json.load(response)
     if data.get("errors"):
-        raise RuntimeError("O GitHub não retornou o calendário completo.")
-    weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return {date.fromisoformat(d["date"]): d["contributionCount"]
-            for week in weeks for d in week["contributionDays"]}
+        raise RuntimeError("Falha na consulta dos commits. Mantendo o gráfico anterior.")
+    user = data["data"]["user"]
+    return [user[f"m{i}"]["totalCommitContributions"] for i in range(len(ranges))]
 
 
-def fortnight(calendar, today):
-    dates = [today - timedelta(days=n) for n in reversed(range(14))]
-    if any(type(calendar.get(d)) is not int or calendar[d] < 0 for d in dates):
-        raise ValueError("Calendário incompleto ou inválido. Mantendo a versão anterior.")
-    return [(d, calendar[d]) for d in dates]
+def number(count):
+    return f"{count:,}".replace(",", ".")
 
 
-def skyline(days):
-    """Sobrepõe o gráfico ao cenário. Todos os dias usam a mesma escala."""
-    peak = max(n for _, n in days)
-    total = sum(n for _, n in days)
-    active = sum(n > 0 for _, n in days)
-    unit = "contribuição" if total == 1 else "contribuições"
-    template = Path(__file__).with_name("noite.svg").read_text(encoding="utf-8")
-    template = template.replace('<rect width="840" height="274" rx="11"/>',
-                                '<path d="M0 0H840V263Q840 274 829 274H11Q0 274 0 263Z"/>')
+def span(rows):
+    return f"{rows[0][0]:%d/%m/%Y} a {rows[-1][1]:%d/%m/%Y}"
+
+
+def chart(rows, mobile=False):
+    total = number(sum(n for _, _, n in rows))
+    peak = max(n for _, _, n in rows)
+    caption = f"Últimos 12 meses · {span(rows)}"
+    if mobile:
+        template = f"""<svg xmlns="http://www.w3.org/2000/svg" width="780" height="682" viewBox="0 0 390 341" role="img" aria-labelledby="name">
+<title id="name">{TITLE}</title>
+<defs><linearGradient id="noite" x2="0" y2="1"><stop stop-color="#151f40"/><stop offset="1" stop-color="#435472"/></linearGradient></defs>
+<path fill="url(#noite)" d="M0 0H390V331Q390 341 380 341H10Q0 341 0 331Z"/>
+<circle cx="348" cy="40" r="22" fill="#ffdfaa"/>
+<path fill="#394968" d="M265 78L341 43L351 43L375 60L390 49V78Z"/>
+<path fill="#243253" d="M0 331V234L93 196L188 211L266 193L390 218V331Q390 341 380 341H10Q0 341 0 331Z"/>
+<text x="18" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">{TITLE}</text>
+<text x="228" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#ffab89">{total}</text>
+<text x="18" y="62" font-family="Arial,sans-serif" font-size="14" fill="#fbefd7">{caption}</text>
+<!--DATA--></svg>"""
+        cols, x0, dx, base, height, radius, font = 6, 40, 62, 165, 65, 13, 14
+    else:
+        template = Path(__file__).with_name("noite.svg").read_text(encoding="utf-8")
+        cols, x0, dx, base, height, radius, font = 12, 57, 66, 215, 89, 16, 17
     if template.count("<!--DATA-->") != 1:
-        raise ValueError("O cenário deve conter um marcador de dados.")
-    parts = [f'<text x="34" y="91" font-family="Arial,sans-serif" font-size="18" fill="#ffefd8">'
-             f'{total} {unit} em {active} de 14 dias · {days[0][0]:%d/%m} a {days[-1][0]:%d/%m/%Y}</text>',
-             '<path d="M24 215H816 M24 169H816 M24 123H816" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>',
-             '<g text-anchor="middle" font-family="monospace" font-size="16">']
-    for i, (d, count) in enumerate(days):
-        x = 56 + 56 * i
-        h = max(3, round(92 * count / (peak or 1))) if count else 0
-        y = 215 - h
-        color = "#ff7766" if count == peak and peak else "#f9dca1"
-        parts.append(f'<g><title>{d:%d/%m/%Y} · {count}</title>')
+        raise ValueError("Marcador do gráfico ausente ou repetido.")
+    parts = []
+    if not mobile:
+        parts.extend([
+            f'<text x="314" y="46" font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#ffab89">{total}</text>',
+            f'<text x="34" y="91" font-family="Arial,sans-serif" font-size="19" fill="#ffefd8">{caption}</text>',
+        ])
+    for b in ([base, base+134] if mobile else [base]):
+        right = 371 if mobile else 816
+        parts.append(f'<path d="M19 {b}H{right} M19 {b-height//2}H{right} M19 {b-height}H{right}" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>')
+    parts.append(f'<g text-anchor="middle" font-family="Arial,sans-serif" font-size="{font}">')
+    for i, (start, end, count) in enumerate(rows):
+        x, bottom = x0 + dx * (i % cols), base + 134 * (i // cols)
+        h = max(3, round(height * count / peak)) if count else 0
+        y = bottom - h
+        color = "#ff7766" if count == peak else "#f9dca1"
+        label = number(count)
+        parts.append(f'<g><title>{start:%d/%m/%Y} a {end:%d/%m/%Y} · {label}</title>')
         if h:
-            parts.append(f'<rect x="{x-15}" y="{y}" width="30" height="{h}" rx="{min(h/2, 7)}" fill="{color}"/>')
-            for row in range(y+6, 212, 7):
-                parts.append(f'<path d="M{x-15} {row}h30" stroke="#a14036" stroke-opacity=".4"/>')
+            parts.append(f'<rect x="{x-radius}" y="{y}" width="{2*radius}" height="{h}" rx="{min(h/2, 7)}" fill="{color}"/>')
+            for line in range(y+6, bottom-3, 7):
+                parts.append(f'<path d="M{x-radius} {line}h{2*radius}" stroke="#a14036" stroke-opacity=".4"/>')
             if h >= 14:
-                parts.append(f'<path d="M{x-8} {y}h16 M{x-8} 215h16" stroke="#111831" stroke-width="3"/>')
+                parts.append(f'<path d="M{x-8} {y}h16 M{x-8} {bottom}h16" stroke="#111831" stroke-width="3"/>')
         else:
-            parts.append(f'<path d="M{x-12} 215h24" stroke="#adb8cb" stroke-width="2"/>')
-        parts.append(f'<text x="{x}" y="{y-9}" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">{count}</text>')
-        parts.append(f'<text x="{x}" y="241" fill="#ffefd8">{d:%d/%m}</text></g>')
-    parts.append("</g>")
-    return template.replace("<!--DATA-->", "\n".join(parts)) + "\n"
+            parts.append(f'<path d="M{x-12} {bottom}h24" stroke="#adb8cb" stroke-width="2"/>')
+        size = min(font, round((dx-7)/(.62*len(label))))
+        parts.append(f'<text x="{x}" y="{y-9}" font-size="{size}" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">{label}</text>')
+        parts.append(f'<text x="{x}" y="{bottom+23}" fill="#ffefd8">{end:%d/%m}</text></g>')
+    return template.replace("<!--DATA-->", "\n".join(parts + ["</g>"])).rstrip() + "\n"
 
 
-def mobile_chart(days):
-    """Duas semanas em duas linhas para manter as datas legíveis no celular."""
-    peak = max(n for _, n in days)
-    total = sum(n for _, n in days)
-    active = sum(n > 0 for _, n in days)
-    unit = "contribuição" if total == 1 else "contribuições"
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="780" height="664" viewBox="0 0 390 332">',
-             '<title>Atividade no GitHub</title>',
-             '<defs><linearGradient id="noite" x2="0" y2="1"><stop stop-color="#151f40"/><stop offset="1" stop-color="#435472"/></linearGradient></defs>',
-             '<path fill="url(#noite)" d="M0 0H390V322Q390 332 380 332H10Q0 332 0 322Z"/>',
-             '<circle cx="342" cy="41" r="23" fill="#ffdfaa"/>',
-             '<path fill="#394968" d="M264 76L336 44L347 44L375 61L390 49V77Z"/>',
-             '<path fill="#28385a" d="M0 332V234L93 196L188 211L266 193L390 218V322Q390 332 380 332Z"/>',
-             '<text x="19" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">Atividade no GitHub</text>',
-             f'<text x="19" y="62" font-family="Arial,sans-serif" font-size="15" fill="#fbefd7">{total} {unit} em {active} de 14 dias</text>',
-             '<g font-family="monospace" text-anchor="middle" font-size="14" fill="#ffeccc">']
-    for i, (d, n) in enumerate(days):
-        x, base = 39 + i % 7 * 52, 159 + i // 7 * 136
-        h = max(4, round(57 * n / (peak or 1))) if n else 2
-        color = "#ff7766" if n and n == peak else "#f9dca1"
-        parts.append(f'<rect x="{x-12}" y="{base-h}" width="24" height="{h}" rx="5" fill="{color}"/>')
-        for y in range(base-h+6, base-2, 6):
-            parts.append(f'<path d="M{x-12} {y}h24" stroke="#a14036" stroke-opacity=".4"/>')
-        parts.append(f'<text x="{x}" y="{base-h-8}" font-weight="bold">{n}</text>')
-        parts.append(f'<text x="{x}" y="{base+21}">{d:%d/%m}</text>')
-    return "".join(parts) + "</g></svg>\n"
-
-
-def summary(days):
-    counts = ', '.join(f"{d:%d/%m} ({n})" for d,n in days)
-    alt = f"Atividade no GitHub entre {days[0][0]:%d/%m/%Y} e {days[-1][0]:%d/%m/%Y}. Contribuições por dia. {counts}."
-    return ('<a href="https://github.com/miranda-1/miranda-1/blob/main/PROJETOS.md#atividade-no-github" title="Ver a tabela de contribuições">'
-            '<picture><source media="(max-width: 840px)" srcset="./assets/painel/noite-mobile.svg" />'
-            f'<img src="./assets/painel/noite.svg" width="100%" align="top" alt="{alt}" /></picture></a>')
-
-
-def update(calendar, today, readme):
-    days = fortnight(calendar, today)
-    text = readme.read_text(encoding="utf-8")
-    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
-        raise ValueError("Confira os marcadores de atividade no README.")
-    before, _, rest = text.partition(START)
-    after = rest.partition(END)[2]
-    updated = before + START + summary(days) + END + after
+def update(counts, today, readme):
+    if len(counts) != 12 or any(type(n) is not int or n < 0 for n in counts):
+        raise ValueError("Contagem incompleta ou inválida. Mantendo a versão anterior.")
+    rows = [(a, b, n) for (a, b), n in zip(periods(today), counts)]
+    total = number(sum(counts))
     guide = readme.parent / "PROJETOS.md"
-    intro = guide.read_text(encoding="utf-8").partition("<!--TABELA-->")[0]
-    rows = "\n".join(f"| {d:%d/%m/%Y} | {n} |" for d,n in days)
-    table = "<!--TABELA-->\n\n| Data | Contribuições |\n| --- | ---: |\n" + rows + "\n"
+    text = readme.read_text(encoding="utf-8")
+    details = guide.read_text(encoding="utf-8")
+    if (text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END)
+            or details.count(TABLE) != 1):
+        raise ValueError("Confira os marcadores de atividade.")
+    intro = details.partition(TABLE)[0].replace("## Atividade no GitHub", "## Commits no ano")
+    table = [f"**{total} commits** de {span(rows)}.",
+             "Cada barra mostra os commits de um mês e indica a data final do período. "
+             "A contagem inclui os commits que o GitHub atribui ao perfil e disponibiliza para esta automação.",
+             "| Início | Fim | Commits |\n| --- | --- | ---: |\n" +
+             "\n".join(f"| {a:%d/%m/%Y} | {b:%d/%m/%Y} | {number(n)} |" for a, b, n in rows) +
+             f"\n| **Total** | | **{total}** |"]
+    alt = f"{TITLE} · {total} de {span(rows)}. Abrir a tabela com os 12 períodos mensais."
+    panel = ('<a href="https://github.com/miranda-1/miranda-1/blob/main/PROJETOS.md#commits-no-ano" title="Ver os commits por mês">'
+             '<picture><source media="(max-width: 840px)" srcset="./assets/painel/noite-mobile.svg?v=ano" />'
+             f'<img src="./assets/painel/noite.svg?v=ano" width="100%" align="top" alt="{alt}" /></picture></a>')
+    updated = text.partition(START)[0] + START + panel + END + text.partition(END)[2]
     folder = readme.parent / "assets" / "painel"
-    (folder / "noite.svg").write_text(skyline(days), encoding="utf-8")
-    (folder / "noite-mobile.svg").write_text(mobile_chart(days), encoding="utf-8")
-    guide.write_text(intro + table, encoding="utf-8")
-    readme.write_text(updated, encoding="utf-8")
+    outputs = {folder/"noite.svg": chart(rows), folder/"noite-mobile.svg": chart(rows, True),
+               guide: intro + TABLE + "\n\n" + "\n\n".join(table) + "\n", readme: updated}
+    for path, content in outputs.items():
+        path.write_text(content, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    update(fetch_calendar(), datetime.now(ZoneInfo("America/Campo_Grande")).date(),
-           Path(os.getenv("README_PATH", "README.md")))
+    today = datetime.now(ZoneInfo("America/Campo_Grande")).date()
+    update(fetch_counts(periods(today)), today, Path(os.getenv("README_PATH", "README.md")))
