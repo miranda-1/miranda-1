@@ -49,6 +49,8 @@ def skyline(days):
     active = sum(n > 0 for _, n in days)
     unit = "contribuição" if total == 1 else "contribuições"
     template = Path(__file__).with_name("noite.svg").read_text(encoding="utf-8")
+    template = template.replace('<rect width="840" height="274" rx="11"/>',
+                                '<path d="M0 0H840V263Q840 274 829 274H11Q0 274 0 263Z"/>')
     if template.count("<!--DATA-->") != 1:
         raise ValueError("O cenário deve conter um marcador de dados.")
     parts = [f'<text x="34" y="91" font-family="Arial,sans-serif" font-size="18" fill="#ffefd8">'
@@ -75,17 +77,40 @@ def skyline(days):
     return template.replace("<!--DATA-->", "\n".join(parts)) + "\n"
 
 
-def summary(days):
+def mobile_chart(days):
+    """Duas semanas em duas linhas para manter as datas legíveis no celular."""
+    peak = max(n for _, n in days)
     total = sum(n for _, n in days)
     active = sum(n > 0 for _, n in days)
-    period = f"{days[0][0]:%d/%m} a {days[-1][0]:%d/%m/%Y}"
     unit = "contribuição" if total == 1 else "contribuições"
-    alt = f"Atividade no GitHub. {total} {unit} em {active} de 14 dias, de {period}."
-    rows = "\n".join(f"| {d:%d/%m/%Y} | {n} |" for d, n in days)
-    return (f'<img src="./assets/lanternas.svg" width="100%" alt="{alt}" />\n\n'
-            '<details>\n<summary>Ver contribuições por dia</summary>\n\n'
-            f'{total} {unit} em {active} de 14 dias · {period}\n\n'
-            f'| Data | Contribuições |\n| --- | ---: |\n{rows}\n\n</details>')
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="780" height="664" viewBox="0 0 390 332">',
+             '<title>Atividade no GitHub</title>',
+             '<defs><linearGradient id="noite" x2="0" y2="1"><stop stop-color="#151f40"/><stop offset="1" stop-color="#435472"/></linearGradient></defs>',
+             '<path fill="url(#noite)" d="M0 0H390V322Q390 332 380 332H10Q0 332 0 322Z"/>',
+             '<circle cx="342" cy="41" r="23" fill="#ffdfaa"/>',
+             '<path fill="#394968" d="M264 76L336 44L347 44L375 61L390 49V77Z"/>',
+             '<path fill="#28385a" d="M0 332V234L93 196L188 211L266 193L390 218V322Q390 332 380 332Z"/>',
+             '<text x="19" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">Atividade no GitHub</text>',
+             f'<text x="19" y="62" font-family="Arial,sans-serif" font-size="15" fill="#fbefd7">{total} {unit} em {active} de 14 dias</text>',
+             '<g font-family="monospace" text-anchor="middle" font-size="14" fill="#ffeccc">']
+    for i, (d, n) in enumerate(days):
+        x, base = 39 + i % 7 * 52, 159 + i // 7 * 136
+        h = max(4, round(57 * n / (peak or 1))) if n else 2
+        color = "#ff7766" if n and n == peak else "#f9dca1"
+        parts.append(f'<rect x="{x-12}" y="{base-h}" width="24" height="{h}" rx="5" fill="{color}"/>')
+        for y in range(base-h+6, base-2, 6):
+            parts.append(f'<path d="M{x-12} {y}h24" stroke="#a14036" stroke-opacity=".4"/>')
+        parts.append(f'<text x="{x}" y="{base-h-8}" font-weight="bold">{n}</text>')
+        parts.append(f'<text x="{x}" y="{base+21}">{d:%d/%m}</text>')
+    return "".join(parts) + "</g></svg>\n"
+
+
+def summary(days):
+    counts = ', '.join(f"{d:%d/%m} ({n})" for d,n in days)
+    alt = f"Atividade no GitHub entre {days[0][0]:%d/%m/%Y} e {days[-1][0]:%d/%m/%Y}. Contribuições por dia. {counts}."
+    return ('<a href="https://github.com/miranda-1/miranda-1/blob/main/PROJETOS.md#atividade-no-github" title="Ver a tabela de contribuições">'
+            '<picture><source media="(max-width: 840px)" srcset="./assets/painel/noite-mobile.svg" />'
+            f'<img src="./assets/painel/noite.svg" width="100%" align="top" alt="{alt}" /></picture></a>')
 
 
 def update(calendar, today, readme):
@@ -95,8 +120,15 @@ def update(calendar, today, readme):
         raise ValueError("Confira os marcadores de atividade no README.")
     before, _, rest = text.partition(START)
     after = rest.partition(END)[2]
-    updated = before + START + "\n\n" + summary(days) + "\n\n" + END + after
-    (readme.parent / "assets" / "lanternas.svg").write_text(skyline(days), encoding="utf-8")
+    updated = before + START + summary(days) + END + after
+    guide = readme.parent / "PROJETOS.md"
+    intro = guide.read_text(encoding="utf-8").partition("<!--TABELA-->")[0]
+    rows = "\n".join(f"| {d:%d/%m/%Y} | {n} |" for d,n in days)
+    table = "<!--TABELA-->\n\n| Data | Contribuições |\n| --- | ---: |\n" + rows + "\n"
+    folder = readme.parent / "assets" / "painel"
+    (folder / "noite.svg").write_text(skyline(days), encoding="utf-8")
+    (folder / "noite-mobile.svg").write_text(mobile_chart(days), encoding="utf-8")
+    guide.write_text(intro + table, encoding="utf-8")
     readme.write_text(updated, encoding="utf-8")
 
 
