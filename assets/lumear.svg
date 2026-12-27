@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Lumear</title>
+  <rect x=".5" y=".5" width="63" height="63" rx="14" fill="#f6f0ff" stroke="#28234c" stroke-opacity=".12"/>
+  <svg x="11" y="11" width="42" height="42" viewBox="34 8 52 62" fill="#171315"><defs><linearGradient id="gradC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C2A85"></stop><stop offset="1" stop-color="#B02A4A"></stop></linearGradient></defs><path d="M48 12 L72 12 L80 26 L72 40 L64 66 L56 66 L48 40 L40 26 Z" fill="none" stroke="url(#gradC)" stroke-width="5" stroke-linejoin="round"></path></svg>
+</svg>

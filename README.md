@@ -11,11 +11,33 @@ Sou **João Victor Miranda Sacco**, desenvolvedor em Campo Grande, MS. Estudo Ci
 
 ## O que estou construindo
 
-**Kopague** · *Em desenvolvimento*  
-Onde foi que eu decidi isso? Estou criando um app que roda no próprio computador e conecta anotações, tarefas e conversas com IA. A ideia é retomar um projeto e encontrar a decisão junto com o motivo que levou a ela.
+<p>
+  <img align="left" src="./assets/kopague.svg" width="56" alt="Kopague" />
+  <strong>Kopague</strong> · <em>Memória pessoal</em><br />
+  Estou criando um app que conecta notas, tarefas e conversas com IA no próprio computador. Quero poder voltar a um projeto e lembrar por que tomei cada decisão.
+  <br clear="left" />
+</p>
 
-**[Lumear Código & Forma](https://www.lumeartech.com.br/)** · *Cofundador*  
-Na Lumear, meu trabalho vai de [sites e sistemas sob medida](https://www.lumeartech.com.br/code) a [peças impressas em 3D](https://www.lumeartech.com.br/3d). Às vezes o protótipo abre no navegador. Outras vezes, eu tiro da impressora.
+<p>
+  <img align="left" src="./assets/lumear.svg" width="56" alt="Lumear" />
+  <strong><a href="https://www.lumeartech.com.br/">Lumear Código &amp; Forma</a></strong> · <em>Cofundador</em><br />
+  Na Lumear, desenvolvo <a href="https://www.lumeartech.com.br/code">sites e sistemas sob medida</a> e crio <a href="https://www.lumeartech.com.br/3d">peças em 3D</a>. Às vezes o protótipo abre no navegador. Outras vezes, eu tiro da impressora.
+  <br clear="left" />
+</p>
+
+<p>
+  <img align="left" src="./assets/semades-ia.svg" width="56" alt="SEMADES.IA" />
+  <strong>SEMADES.IA</strong> · <em>Protótipo experimental</em><br />
+  Um assistente para quem precisa de serviços da SEMADES em Campo Grande. A pessoa pergunta com as próprias palavras e encontra os passos e as fontes oficiais.
+  <br clear="left" />
+</p>
+
+<p>
+  <img align="left" src="./assets/aqr.svg" width="56" alt="AQR" />
+  <strong>AQR</strong> · <em>Análise e Qualificação de Requerimentos</em><br />
+  Estou desenvolvendo uma ferramenta interna que compara versões de PDFs, destaca o que mudou e ajuda a conferir os documentos de processos cartográficos.
+  <br clear="left" />
+</p>
 
 ## Explore o código
 
