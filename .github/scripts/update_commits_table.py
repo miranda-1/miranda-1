@@ -43,31 +43,36 @@ def fortnight(calendar, today):
 
 
 def skyline(days):
+    """Sobrepõe o gráfico ao cenário. Todos os dias usam a mesma escala."""
     peak = max(n for _, n in days)
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 158" width="840" height="158" role="img" aria-labelledby="chart">',
-             '<title id="chart">Contribuições diárias de miranda-1</title>',
-             '<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171334"/><stop offset="1" stop-color="#422968"/></linearGradient></defs>',
-             '<rect width="840" height="158" rx="12" fill="url(#sky)"/>',
-             '<path d="M14 122H826 M14 82H826 M14 42H826" stroke="#af97ea" stroke-opacity=".15" stroke-dasharray="3 5"/>',
+    total = sum(n for _, n in days)
+    active = sum(n > 0 for _, n in days)
+    unit = "contribuição" if total == 1 else "contribuições"
+    template = Path(__file__).with_name("noite.svg").read_text(encoding="utf-8")
+    if template.count("<!--DATA-->") != 1:
+        raise ValueError("O cenário deve conter um marcador de dados.")
+    parts = [f'<text x="34" y="91" font-family="Arial,sans-serif" font-size="18" fill="#ffefd8">'
+             f'{total} {unit} em {active} de 14 dias · {days[0][0]:%d/%m} a {days[-1][0]:%d/%m/%Y}</text>',
+             '<path d="M24 215H816 M24 169H816 M24 123H816" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>',
              '<g text-anchor="middle" font-family="monospace" font-size="16">']
     for i, (d, count) in enumerate(days):
-        x = 43 + 58 * i
-        h = max(3, round(84 * count / (peak or 1))) if count else 0
-        y = 122 - h
-        color = "#78f4cf" if count == peak and peak else "#b99aff"
+        x = 56 + 56 * i
+        h = max(3, round(92 * count / (peak or 1))) if count else 0
+        y = 215 - h
+        color = "#ff7766" if count == peak and peak else "#f9dca1"
         parts.append(f'<g><title>{d:%d/%m/%Y} · {count}</title>')
         if h:
-            parts.append(f'<rect x="{x-18}" y="{y}" width="36" height="{h}" fill="{color}"/>')
-            parts.append(f'<rect x="{x+11}" y="{y}" width="7" height="{h}" fill="#1c1235" opacity=".24"/>')
-            windows = "".join(f"M{x+dx} {wy}h5v4h-5z" for wy in range(y+6, 119, 10)
-                              for dx in (-13, -5, 3) if (dx+wy+i) % 7 > 1)
-            if windows:
-                parts.append(f'<path d="{windows}" fill="#251b4a" opacity=".64"/>')
+            parts.append(f'<rect x="{x-15}" y="{y}" width="30" height="{h}" rx="{min(h/2, 7)}" fill="{color}"/>')
+            for row in range(y+6, 212, 7):
+                parts.append(f'<path d="M{x-15} {row}h30" stroke="#a14036" stroke-opacity=".4"/>')
+            if h >= 14:
+                parts.append(f'<path d="M{x-8} {y}h16 M{x-8} 215h16" stroke="#111831" stroke-width="3"/>')
         else:
-            parts.append(f'<path d="M{x-18} 122h36" stroke="#907cb3" stroke-width="2"/>')
-        parts.append(f'<text x="{x}" y="{y-9}" fill="#fff6e9" font-weight="bold">{count}</text>')
-        parts.append(f'<text x="{x}" y="145" fill="#e0d5f8">{d:%d/%m}</text></g>')
-    return "\n".join(parts + ["</g></svg>", ""])
+            parts.append(f'<path d="M{x-12} 215h24" stroke="#adb8cb" stroke-width="2"/>')
+        parts.append(f'<text x="{x}" y="{y-9}" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">{count}</text>')
+        parts.append(f'<text x="{x}" y="241" fill="#ffefd8">{d:%d/%m}</text></g>')
+    parts.append("</g>")
+    return template.replace("<!--DATA-->", "\n".join(parts)) + "\n"
 
 
 def summary(days):
@@ -75,9 +80,12 @@ def summary(days):
     active = sum(n > 0 for _, n in days)
     period = f"{days[0][0]:%d/%m} a {days[-1][0]:%d/%m/%Y}"
     unit = "contribuição" if total == 1 else "contribuições"
-    alt = "Contribuições por dia. " + ", ".join(f"{d:%d/%m} ({n})" for d, n in days)
-    return (f"**{total} {unit}** em **{active} de 14 dias** · {period}\n\n"
-            f'<img src="./assets/atividade.svg" width="100%" alt="{alt}" />')
+    alt = f"Atividade no GitHub. {total} {unit} em {active} de 14 dias, de {period}."
+    rows = "\n".join(f"| {d:%d/%m/%Y} | {n} |" for d, n in days)
+    return (f'<img src="./assets/atividade.svg" width="100%" alt="{alt}" />\n\n'
+            '<details>\n<summary>Ver contribuições por dia</summary>\n\n'
+            f'{total} {unit} em {active} de 14 dias · {period}\n\n'
+            f'| Data | Contribuições |\n| --- | ---: |\n{rows}\n\n</details>')
 
 
 def update(calendar, today, readme):

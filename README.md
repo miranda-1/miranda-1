@@ -1,4 +1,4 @@
-<img src="./assets/miranda.svg" width="100%" alt="João Victor Miranda e Gengar nos telhados de Campo Grande ao pôr do sol" />
+<img src="./assets/miranda.svg" width="100%" alt="João Victor Miranda e Gengar entre o Monte Fuji e as cerejeiras ao nascer do sol" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -9,37 +9,37 @@
 
 Sou **João Victor Miranda Sacco**, desenvolvedor em Campo Grande, MS. Estudo Ciência da Computação e faço estágio na Prefeitura, onde trabalho com dados e painéis de indicadores.
 
-## O que estou construindo
+<picture>
+  <source media="(max-width: 780px)" srcset="./assets/projetos-mobile.svg" />
+  <img src="./assets/projetos.svg" width="100%" alt="O que estou construindo. Kopague, memória pessoal local. Lumear Código e Forma, sistemas e impressão 3D. SEMADES.IA, protótipo de assistente para serviços municipais. AQR, comparação de documentos." />
+</picture>
+
+<details>
+<summary><strong>Conheça os quatro projetos</strong> · Detalhes e links da Lumear</summary>
 
 <p>
-  <img align="left" src="./assets/kopague.svg" width="56" alt="Kopague" />
   <strong>Kopague</strong> · <em>Memória pessoal</em><br />
   Estou criando um app que conecta notas, tarefas e conversas com IA no próprio computador. Quero poder voltar a um projeto e lembrar por que tomei cada decisão.
-  <br clear="left" />
 </p>
 
 <p>
-  <img align="left" src="./assets/lumear.svg" width="56" alt="Lumear" />
   <strong><a href="https://www.lumeartech.com.br/">Lumear Código &amp; Forma</a></strong> · <em>Cofundador</em><br />
   Na Lumear, desenvolvo <a href="https://www.lumeartech.com.br/code">sites e sistemas sob medida</a> e crio <a href="https://www.lumeartech.com.br/3d">peças em 3D</a>. Às vezes o protótipo abre no navegador. Outras vezes, eu tiro da impressora.
-  <br clear="left" />
 </p>
 
 <p>
-  <img align="left" src="./assets/semades-ia.svg" width="56" alt="SEMADES.IA" />
   <strong>SEMADES.IA</strong> · <em>Protótipo experimental</em><br />
   Um assistente para quem precisa de serviços da SEMADES em Campo Grande. A pessoa pergunta com as próprias palavras e encontra os passos e as fontes oficiais.
-  <br clear="left" />
 </p>
 
 <p>
-  <img align="left" src="./assets/aqr.svg" width="56" alt="AQR" />
   <strong>AQR</strong> · <em>Análise e Qualificação de Requerimentos</em><br />
   Estou desenvolvendo uma ferramenta interna que compara versões de PDFs, destaca o que mudou e ajuda a conferir os documentos de processos cartográficos.
-  <br clear="left" />
 </p>
 
-## Explore o código
+</details>
+
+<img src="./assets/codigo.svg" width="100%" alt="Explore o código" />
 
 <details>
 <summary><strong>Rota Bioceânica</strong> &nbsp;·&nbsp; Qual caminho você escolheria para cruzar os Andes?</summary>
@@ -77,12 +77,32 @@ Neste protótipo acadêmico em **React e TypeScript**, o painel simula o monitor
 
 </details>
 
-## Atividade no GitHub
-
 <!--ACTIVITY:START-->
 
-**506 contribuições** em **10 de 14 dias** · 14/12 a 27/12/2026
+<img src="./assets/atividade.svg" width="100%" alt="Atividade no GitHub. 506 contribuições em 10 de 14 dias, de 14/12 a 27/12/2026." />
 
-<img src="./assets/atividade.svg" width="100%" alt="Contribuições por dia. 14/12 (55), 15/12 (0), 16/12 (33), 17/12 (9), 18/12 (0), 19/12 (24), 20/12 (66), 21/12 (21), 22/12 (18), 23/12 (119), 24/12 (53), 25/12 (108), 26/12 (0), 27/12 (0)" />
+<details>
+<summary>Ver contribuições por dia</summary>
+
+506 contribuições em 10 de 14 dias · 14/12 a 27/12/2026
+
+| Data | Contribuições |
+| --- | ---: |
+| 14/12/2026 | 55 |
+| 15/12/2026 | 0 |
+| 16/12/2026 | 33 |
+| 17/12/2026 | 9 |
+| 18/12/2026 | 0 |
+| 19/12/2026 | 24 |
+| 20/12/2026 | 66 |
+| 21/12/2026 | 21 |
+| 22/12/2026 | 18 |
+| 23/12/2026 | 119 |
+| 24/12/2026 | 53 |
+| 25/12/2026 | 108 |
+| 26/12/2026 | 0 |
+| 27/12/2026 | 0 |
+
+</details>
 
 <!--ACTIVITY:END-->
