@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="198" viewBox="0 0 168 99" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="198" viewBox="0 0 168 99" preserveAspectRatio="none" role="img">
   <title>LinkedIn</title>
-  <rect width="168" height="99" fill="#fbefd7"/>
+  <rect x="-8" y="-8" width="184" height="115" fill="#fbefd7" shape-rendering="crispEdges"/>
   <circle cx="84" cy="42" r="25" fill="#192346"/>
   <g transform="translate(84 42) scale(0.984) translate(-22 -22)"><g fill="#fbefd7" transform="translate(10 10)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></g></g>
   <text x="84" y="89" font-size="16" font-weight="600" font-family="Arial,sans-serif" fill="#192346" text-anchor="middle">LinkedIn</text>

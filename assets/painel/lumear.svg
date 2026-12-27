@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="198" viewBox="0 0 168 99" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="198" viewBox="0 0 168 99" preserveAspectRatio="none" role="img">
   <title>Lumear</title>
-  <rect width="168" height="99" fill="#fbefd7"/>
+  <rect x="-8" y="-8" width="184" height="115" fill="#fbefd7" shape-rendering="crispEdges"/>
   <circle cx="84" cy="42" r="25" fill="#192346"/>
   <g transform="translate(84 42) scale(1.070) translate(-22 -22)"><g fill="#fbefd7" transform="translate(10 10)"><path d="M7 1.5H17L20 7L17 13L13.8 22.5H10.2L7 13L4 7Z" fill="none" stroke="#fbefd7" stroke-width="2.4" stroke-linejoin="round"/></g></g>
   <text x="84" y="89" font-size="16" font-weight="600" font-family="Arial,sans-serif" fill="#192346" text-anchor="middle">Lumear</text>
