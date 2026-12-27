@@ -1,250 +1,66 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&text=Miranda&fontAlign=50&fontAlignY=38&color=0:301B50,50:6A0DAD,100:9400D3&fontColor=ffffff&desc=Desenvolvimento%20de%20software%20%E2%80%A2%20Automa%C3%A7%C3%A3o%20%E2%80%A2%20Solu%C3%A7%C3%B5es%20reais&descAlign=50&descAlignY=62&descSize=16&animation=fadeIn" alt="Banner de João Victor Miranda Sacco" />
-</p>
+<img src="./assets/miranda.svg" width="100%" alt="João Victor Miranda e Gengar nos telhados de Campo Grande ao pôr do sol" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/94.gif" width="110" alt="Gengar animado" />
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:joaovictor10_miranda@hotmail.com"><strong>E-mail</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.lumeartech.com.br/"><strong>Lumear</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/miranda-1?tab=repositories"><strong>Repositórios</strong></a>
 </p>
 
-<h1 align="center">Olá, eu sou João Victor Miranda Sacco 👋</h1>
+Sou **João Victor Miranda Sacco**, desenvolvedor em Campo Grande, MS. Estudo Ciência da Computação e faço estágio na Prefeitura, onde trabalho com dados e painéis de indicadores.
 
-<p align="center">
-  Estudante de Ciência da Computação e desenvolvedor focado em transformar problemas reais em sistemas úteis.
-</p>
+## O que estou construindo
 
-<p align="center">
-  <a href="mailto:joaovictor10_miranda@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Fale%20comigo-9400D3?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-9400D3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/miranda-1?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-9400D3?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios no GitHub" />
-  </a>
-</p>
+**Kopague** · *Em desenvolvimento*  
+Onde foi que eu decidi isso? Estou criando um app que roda no próprio computador e conecta anotações, tarefas e conversas com IA. A ideia é retomar um projeto e encontrar a decisão junto com o motivo que levou a ela.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=miranda-1&style=flat-square&label=Visualiza%C3%A7%C3%B5es&color=9400D3" alt="Visualizações do perfil" />
-</p>
+**[Lumear Código & Forma](https://www.lumeartech.com.br/)** · *Cofundador*  
+Na Lumear, meu trabalho vai de [sites e sistemas sob medida](https://www.lumeartech.com.br/code) a [peças impressas em 3D](https://www.lumeartech.com.br/3d). Às vezes o protótipo abre no navegador. Outras vezes, eu tiro da impressora.
 
-<br />
+## Explore o código
 
-<br />
+<details>
+<summary><strong>Rota Bioceânica</strong> &nbsp;·&nbsp; Qual caminho você escolheria para cruzar os Andes?</summary>
 
-🧩 Sobre mim
+No simulador que fizemos na faculdade, há duas travessias dos Andes entre Salta e San Pedro de Atacama. Pelo **Paso de Jama** são 530 km e o ponto mais alto fica a 4.200 m. Pelo **Paso de Sico** são 650 km e o ponto mais alto fica a 3.550 m.
 
-<table>
-  <tr>
-    <td width="70" align="center">🎓</td>
-    <td>
-      <strong>Formação</strong><br />
-      Estudante do 6º semestre de Ciência da Computação.
-    </td>
-  </tr>
-  <tr>
-    <td width="70" align="center">💼</td>
-    <td>
-      <strong>Atuação</strong><br />
-      Estagiário na Prefeitura de Campo Grande – MS e cofundador da Lumear Código & Forma.
-    </td>
-  </tr>
-  <tr>
-    <td width="70" align="center">🎯</td>
-    <td>
-      <strong>Foco</strong><br />
-      Desenvolvimento de sistemas web, automação de processos e soluções para problemas reais.
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>Revelar a escolha do algoritmo</strong></summary>
 
-<br />
+Se só a distância conta, **Jama** vence. Com o relevo ativado, **Sico** vence. A cada metro de subida ou descida, nosso modelo soma 0,4 ao custo. Passar 650 m mais baixo poupa 650 m de subida e outros 650 m de descida. São 520 pontos de economia para apenas 120 km extras.
 
-<br />
+[Ver a função de custo](https://github.com/miranda-1/rota-bioceanica/blob/main/data.js) · [Comparar Dijkstra e A\*](https://github.com/miranda-1/rota-bioceanica/blob/main/algorithms.js)
 
-🚀 Projetos em destaque
+</details>
 
-💜 Lumear Código & Forma
+[Explorar o projeto em JavaScript](https://github.com/miranda-1/rota-bioceanica)
 
-Empresa criada para unir desenvolvimento de software e fabricação digital, com soluções em sites, sistemas, automações e impressão 3D.
+</details>
 
-Next.js React TypeScript Tailwind CSS Design de Produto Impressão 3D
+<details>
+<summary><strong>miranda-shell</strong> &nbsp;·&nbsp; Uma barra lateral para o meu desktop Linux</summary>
 
-🌱 Projeto em evolução contínua.
+Com **Quickshell e QML**, criei uma barra para o Hyprland que abre um painel com os espaços de trabalho, atalhos e controles de mídia. O minimapa mostra as janelas de todos os monitores e permite escolher qual delas colocar em foco.
 
-📄 AQR — Comparação e Triagem Documental
+[Ver o código e testar com a Waybar ainda aberta](https://github.com/miranda-1/miranda-shell)
 
-Aplicação web interna que compara versões de documentos em PDF e auxilia na triagem dos documentos obrigatórios de processos cartográficos.
+</details>
 
-Python FastAPI React TypeScript Vite Tailwind CSS
+<details>
+<summary><strong>HidroIA</strong> &nbsp;·&nbsp; Como destacar uma leitura de rio fora do padrão?</summary>
 
-🔒 Processamento temporário dos arquivos, sem armazenamento permanente.
+Neste protótipo acadêmico em **React e TypeScript**, o painel simula o monitoramento de bacias hidrográficas. Dá para explorar como uma medição atípica apareceria para quem acompanha o nível dos rios. Os dados e a análise são simulados.
 
-📊 Painel de Indicadores — SEMADES
+[Abrir o repositório do HidroIA](https://github.com/miranda-1/hidroia-brasil-ts)
 
-Painel web para centralizar e visualizar indicadores, tornando a consulta de dados mais simples e apoiando a tomada de decisões.
+</details>
 
-React TypeScript Vite Node.js Express MongoDB Recharts
+## Atividade no GitHub
 
-🔒 Projeto institucional com partes não públicas.
+<!--ACTIVITY:START-->
 
-<br />
+**506 contribuições** em **10 de 14 dias** · 14/12 a 27/12/2026
 
-<br />
+<img src="./assets/atividade.svg" width="100%" alt="Contribuições por dia. 14/12 (55), 15/12 (0), 16/12 (33), 17/12 (9), 18/12 (0), 19/12 (24), 20/12 (66), 21/12 (21), 22/12 (18), 23/12 (119), 24/12 (53), 25/12 (108), 26/12 (0), 27/12 (0)" />
 
-⚙️ Tecnologias
-
-Linguagens
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-9400D3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-9400D3?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Python-9400D3?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/C%2B%2B-9400D3?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Java-9400D3?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/C%23-9400D3?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-</p>
-
-Front-end e desktop
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-9400D3?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Next.js-9400D3?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Electron-9400D3?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Vite-9400D3?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-9400D3?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-Back-end e dados
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-9400D3?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Express-9400D3?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/SQLite-9400D3?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/MongoDB-9400D3?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-
-Ferramentas e ambiente
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-9400D3?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/GitHub-9400D3?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Docker-9400D3?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Linux-9400D3?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/macOS-9400D3?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/VS%20Code-9400D3?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-</p>
-
-<br />
-
-<br />
-
-📚 Foco de aprendizado
-
-Desenvolvimento full stack com React, TypeScript e Node.js
-
-Automação e construção de APIs com Python e FastAPI
-
-Bancos de dados, Docker, Linux e implantação de aplicações
-
-<br />
-
-<br />
-
-📈 Estatísticas
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=miranda-1&theme=midnight_purple" alt="Resumo do perfil no GitHub" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=miranda-1&theme=midnight_purple" alt="Estatísticas gerais do GitHub" />
-  &nbsp;
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=miranda-1&theme=midnight_purple" alt="Repositórios por linguagem" />
-</p>
-
-<br />
-
-<br />
-
-📬 Vamos conversar?
-
-Estou aberto a trocar experiências, colaborar em projetos e conhecer novas oportunidades na área de tecnologia.
-
-<p align="center">
-  <a href="mailto:joaovictor10_miranda@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-joaovictor10__miranda%40hotmail.com-9400D3?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a">
-    <img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Victor%20Miranda-9400D3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/94.gif" width="80" alt="Gengar animado" />
-</p>
-
-<p align="center">
-  <strong>Construindo, aprendendo e evoluindo um projeto de cada vez.</strong>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:301B50,50:6A0DAD,100:9400D3" alt="Rodapé roxo" />
-</p>
-
-
-<!--COMMITS_TABLE_START-->
-### 🔮 Últimos 14 dias
-
-| Data | Commits |
-|:----:|:-------:|
-| 2026-12-27 | **0** |
-| 2026-12-26 | **0** |
-| 2026-12-25 | **108** |
-| 2026-12-24 | **53** |
-| 2026-12-23 | **119** |
-| 2026-12-22 | **18** |
-| 2026-12-21 | **21** |
-| 2026-12-20 | **66** |
-| 2026-12-19 | **24** |
-| 2026-12-18 | **0** |
-| 2026-12-17 | **9** |
-| 2026-12-16 | **33** |
-| 2026-12-15 | **0** |
-| 2026-12-14 | **55** |
-
-### 💜 Commits por dia da semana (últimos 14 dias)
-
-| Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **76** | **18** | **152** | **62** | **108** | **24** | **66** |
-
-<!--COMMITS_TABLE_END-->
-
-
-<!--COMMITS_SUMMARY_START-->
-- **Commits no mês (December/2026)**: **714**
-- **Média diária no mês**: **26.44** commits/dia
-- **Total de commits (ano atual)**: **306**
-
-<!--COMMITS_SUMMARY_END-->
+<!--ACTIVITY:END-->

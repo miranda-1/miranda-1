@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 158" width="840" height="158" role="img" aria-labelledby="chart">
+<title id="chart">Contribuições diárias de miranda-1</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171334"/><stop offset="1" stop-color="#422968"/></linearGradient></defs>
+<rect width="840" height="158" rx="12" fill="url(#sky)"/>
+<path d="M14 122H826 M14 82H826 M14 42H826" stroke="#af97ea" stroke-opacity=".15" stroke-dasharray="3 5"/>
+<g text-anchor="middle" font-family="monospace" font-size="16">
+<g><title>14/12/2026 · 55</title>
+<rect x="25" y="83" width="36" height="39" fill="#b99aff"/>
+<rect x="54" y="83" width="7" height="39" fill="#1c1235" opacity=".24"/>
+<path d="M30 89h5v4h-5zM30 99h5v4h-5zM38 99h5v4h-5zM46 99h5v4h-5zM30 109h5v4h-5zM38 109h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="43" y="74" fill="#fff6e9" font-weight="bold">55</text>
+<text x="43" y="145" fill="#e0d5f8">14/12</text></g>
+<g><title>15/12/2026 · 0</title>
+<path d="M83 122h36" stroke="#907cb3" stroke-width="2"/>
+<text x="101" y="113" fill="#fff6e9" font-weight="bold">0</text>
+<text x="101" y="145" fill="#e0d5f8">15/12</text></g>
+<g><title>16/12/2026 · 33</title>
+<rect x="141" y="99" width="36" height="23" fill="#b99aff"/>
+<rect x="170" y="99" width="7" height="23" fill="#1c1235" opacity=".24"/>
+<path d="M146 105h5v4h-5zM154 105h5v4h-5zM162 105h5v4h-5zM146 115h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="159" y="90" fill="#fff6e9" font-weight="bold">33</text>
+<text x="159" y="145" fill="#e0d5f8">16/12</text></g>
+<g><title>17/12/2026 · 9</title>
+<rect x="199" y="116" width="36" height="6" fill="#b99aff"/>
+<rect x="228" y="116" width="7" height="6" fill="#1c1235" opacity=".24"/>
+<text x="217" y="107" fill="#fff6e9" font-weight="bold">9</text>
+<text x="217" y="145" fill="#e0d5f8">17/12</text></g>
+<g><title>18/12/2026 · 0</title>
+<path d="M257 122h36" stroke="#907cb3" stroke-width="2"/>
+<text x="275" y="113" fill="#fff6e9" font-weight="bold">0</text>
+<text x="275" y="145" fill="#e0d5f8">18/12</text></g>
+<g><title>19/12/2026 · 24</title>
+<rect x="315" y="105" width="36" height="17" fill="#b99aff"/>
+<rect x="344" y="105" width="7" height="17" fill="#1c1235" opacity=".24"/>
+<path d="M320 111h5v4h-5zM328 111h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="333" y="96" fill="#fff6e9" font-weight="bold">24</text>
+<text x="333" y="145" fill="#e0d5f8">19/12</text></g>
+<g><title>20/12/2026 · 66</title>
+<rect x="373" y="75" width="36" height="47" fill="#b99aff"/>
+<rect x="402" y="75" width="7" height="47" fill="#1c1235" opacity=".24"/>
+<path d="M378 81h5v4h-5zM386 81h5v4h-5zM394 81h5v4h-5zM394 91h5v4h-5zM378 101h5v4h-5zM386 101h5v4h-5zM394 101h5v4h-5zM378 111h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="391" y="66" fill="#fff6e9" font-weight="bold">66</text>
+<text x="391" y="145" fill="#e0d5f8">20/12</text></g>
+<g><title>21/12/2026 · 21</title>
+<rect x="431" y="107" width="36" height="15" fill="#b99aff"/>
+<rect x="460" y="107" width="7" height="15" fill="#1c1235" opacity=".24"/>
+<path d="M436 113h5v4h-5zM444 113h5v4h-5zM452 113h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="449" y="98" fill="#fff6e9" font-weight="bold">21</text>
+<text x="449" y="145" fill="#e0d5f8">21/12</text></g>
+<g><title>22/12/2026 · 18</title>
+<rect x="489" y="109" width="36" height="13" fill="#b99aff"/>
+<rect x="518" y="109" width="7" height="13" fill="#1c1235" opacity=".24"/>
+<path d="M494 115h5v4h-5zM502 115h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="507" y="100" fill="#fff6e9" font-weight="bold">18</text>
+<text x="507" y="145" fill="#e0d5f8">22/12</text></g>
+<g><title>23/12/2026 · 119</title>
+<rect x="547" y="38" width="36" height="84" fill="#78f4cf"/>
+<rect x="576" y="38" width="7" height="84" fill="#1c1235" opacity=".24"/>
+<path d="M552 44h5v4h-5zM560 44h5v4h-5zM560 54h5v4h-5zM568 54h5v4h-5zM552 64h5v4h-5zM560 64h5v4h-5zM568 64h5v4h-5zM568 74h5v4h-5zM552 84h5v4h-5zM560 84h5v4h-5zM568 84h5v4h-5zM552 94h5v4h-5zM552 104h5v4h-5zM560 104h5v4h-5zM568 104h5v4h-5zM552 114h5v4h-5zM560 114h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="565" y="29" fill="#fff6e9" font-weight="bold">119</text>
+<text x="565" y="145" fill="#e0d5f8">23/12</text></g>
+<g><title>24/12/2026 · 53</title>
+<rect x="605" y="85" width="36" height="37" fill="#b99aff"/>
+<rect x="634" y="85" width="7" height="37" fill="#1c1235" opacity=".24"/>
+<path d="M610 91h5v4h-5zM618 91h5v4h-5zM626 91h5v4h-5zM626 101h5v4h-5zM610 111h5v4h-5zM618 111h5v4h-5zM626 111h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="623" y="76" fill="#fff6e9" font-weight="bold">53</text>
+<text x="623" y="145" fill="#e0d5f8">24/12</text></g>
+<g><title>25/12/2026 · 108</title>
+<rect x="663" y="46" width="36" height="76" fill="#b99aff"/>
+<rect x="692" y="46" width="7" height="76" fill="#1c1235" opacity=".24"/>
+<path d="M676 52h5v4h-5zM684 52h5v4h-5zM668 62h5v4h-5zM676 62h5v4h-5zM684 62h5v4h-5zM684 72h5v4h-5zM668 82h5v4h-5zM676 82h5v4h-5zM684 82h5v4h-5zM668 92h5v4h-5zM668 102h5v4h-5zM676 102h5v4h-5zM684 102h5v4h-5zM668 112h5v4h-5zM676 112h5v4h-5z" fill="#251b4a" opacity=".64"/>
+<text x="681" y="37" fill="#fff6e9" font-weight="bold">108</text>
+<text x="681" y="145" fill="#e0d5f8">25/12</text></g>
+<g><title>26/12/2026 · 0</title>
+<path d="M721 122h36" stroke="#907cb3" stroke-width="2"/>
+<text x="739" y="113" fill="#fff6e9" font-weight="bold">0</text>
+<text x="739" y="145" fill="#e0d5f8">26/12</text></g>
+<g><title>27/12/2026 · 0</title>
+<path d="M779 122h36" stroke="#907cb3" stroke-width="2"/>
+<text x="797" y="113" fill="#fff6e9" font-weight="bold">0</text>
+<text x="797" y="145" fill="#e0d5f8">27/12</text></g>
+</g></svg>
