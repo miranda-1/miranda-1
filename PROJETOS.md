@@ -62,23 +62,26 @@ Neste protótipo acadêmico em **React e TypeScript**, o painel simula o monitor
 
 [Voltar ao perfil](https://github.com/miranda-1)
 
-## Atividade no GitHub
+## Commits no ano
 
 <!--TABELA-->
 
-| Data | Contribuições |
-| --- | ---: |
-| 14/12/2026 | 55 |
-| 15/12/2026 | 0 |
-| 16/12/2026 | 33 |
-| 17/12/2026 | 9 |
-| 18/12/2026 | 0 |
-| 19/12/2026 | 24 |
-| 20/12/2026 | 66 |
-| 21/12/2026 | 21 |
-| 22/12/2026 | 18 |
-| 23/12/2026 | 119 |
-| 24/12/2026 | 53 |
-| 25/12/2026 | 108 |
-| 26/12/2026 | 0 |
-| 27/12/2026 | 0 |
+**317 commits** de 28/12/2025 a 27/12/2026.
+
+Cada barra mostra os commits de um mês e indica a data final do período. A contagem inclui os commits que o GitHub atribui ao perfil e disponibiliza para esta automação.
+
+| Início | Fim | Commits |
+| --- | --- | ---: |
+| 28/12/2025 | 27/01/2026 | 0 |
+| 28/01/2026 | 27/02/2026 | 0 |
+| 28/02/2026 | 27/03/2026 | 4 |
+| 28/03/2026 | 27/04/2026 | 0 |
+| 28/04/2026 | 27/05/2026 | 45 |
+| 28/05/2026 | 27/06/2026 | 186 |
+| 28/06/2026 | 27/07/2026 | 6 |
+| 28/07/2026 | 27/08/2026 | 0 |
+| 28/08/2026 | 27/09/2026 | 6 |
+| 28/09/2026 | 27/10/2026 | 52 |
+| 28/10/2026 | 27/11/2026 | 7 |
+| 28/11/2026 | 27/12/2026 | 11 |
+| **Total** | | **317** |

@@ -1,1 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="664" viewBox="0 0 390 332"><title>Atividade no GitHub</title><defs><linearGradient id="noite" x2="0" y2="1"><stop stop-color="#151f40"/><stop offset="1" stop-color="#435472"/></linearGradient></defs><path fill="url(#noite)" d="M0 0H390V322Q390 332 380 332H10Q0 332 0 322Z"/><circle cx="342" cy="41" r="23" fill="#ffdfaa"/><path fill="#394968" d="M264 76L336 44L347 44L375 61L390 49V77Z"/><path fill="#28385a" d="M0 332V234L93 196L188 211L266 193L390 218V322Q390 332 380 332Z"/><text x="19" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">Atividade no GitHub</text><text x="19" y="62" font-family="Arial,sans-serif" font-size="15" fill="#fbefd7">506 contribuições em 10 de 14 dias</text><g font-family="monospace" text-anchor="middle" font-size="14" fill="#ffeccc"><rect x="27" y="133" width="24" height="26" rx="5" fill="#f9dca1"/><path d="M27 139h24" stroke="#a14036" stroke-opacity=".4"/><path d="M27 145h24" stroke="#a14036" stroke-opacity=".4"/><path d="M27 151h24" stroke="#a14036" stroke-opacity=".4"/><text x="39" y="125" font-weight="bold">55</text><text x="39" y="180">14/12</text><rect x="79" y="157" width="24" height="2" rx="5" fill="#f9dca1"/><text x="91" y="149" font-weight="bold">0</text><text x="91" y="180">15/12</text><rect x="131" y="143" width="24" height="16" rx="5" fill="#f9dca1"/><path d="M131 149h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 155h24" stroke="#a14036" stroke-opacity=".4"/><text x="143" y="135" font-weight="bold">33</text><text x="143" y="180">16/12</text><rect x="183" y="155" width="24" height="4" rx="5" fill="#f9dca1"/><text x="195" y="147" font-weight="bold">9</text><text x="195" y="180">17/12</text><rect x="235" y="157" width="24" height="2" rx="5" fill="#f9dca1"/><text x="247" y="149" font-weight="bold">0</text><text x="247" y="180">18/12</text><rect x="287" y="148" width="24" height="11" rx="5" fill="#f9dca1"/><path d="M287 154h24" stroke="#a14036" stroke-opacity=".4"/><text x="299" y="140" font-weight="bold">24</text><text x="299" y="180">19/12</text><rect x="339" y="127" width="24" height="32" rx="5" fill="#f9dca1"/><path d="M339 133h24" stroke="#a14036" stroke-opacity=".4"/><path d="M339 139h24" stroke="#a14036" stroke-opacity=".4"/><path d="M339 145h24" stroke="#a14036" stroke-opacity=".4"/><path d="M339 151h24" stroke="#a14036" stroke-opacity=".4"/><text x="351" y="119" font-weight="bold">66</text><text x="351" y="180">20/12</text><rect x="27" y="285" width="24" height="10" rx="5" fill="#f9dca1"/><path d="M27 291h24" stroke="#a14036" stroke-opacity=".4"/><text x="39" y="277" font-weight="bold">21</text><text x="39" y="316">21/12</text><rect x="79" y="286" width="24" height="9" rx="5" fill="#f9dca1"/><path d="M79 292h24" stroke="#a14036" stroke-opacity=".4"/><text x="91" y="278" font-weight="bold">18</text><text x="91" y="316">22/12</text><rect x="131" y="238" width="24" height="57" rx="5" fill="#ff7766"/><path d="M131 244h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 250h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 256h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 262h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 268h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 274h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 280h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 286h24" stroke="#a14036" stroke-opacity=".4"/><path d="M131 292h24" stroke="#a14036" stroke-opacity=".4"/><text x="143" y="230" font-weight="bold">119</text><text x="143" y="316">23/12</text><rect x="183" y="270" width="24" height="25" rx="5" fill="#f9dca1"/><path d="M183 276h24" stroke="#a14036" stroke-opacity=".4"/><path d="M183 282h24" stroke="#a14036" stroke-opacity=".4"/><path d="M183 288h24" stroke="#a14036" stroke-opacity=".4"/><text x="195" y="262" font-weight="bold">53</text><text x="195" y="316">24/12</text><rect x="235" y="243" width="24" height="52" rx="5" fill="#f9dca1"/><path d="M235 249h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 255h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 261h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 267h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 273h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 279h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 285h24" stroke="#a14036" stroke-opacity=".4"/><path d="M235 291h24" stroke="#a14036" stroke-opacity=".4"/><text x="247" y="235" font-weight="bold">108</text><text x="247" y="316">25/12</text><rect x="287" y="293" width="24" height="2" rx="5" fill="#f9dca1"/><text x="299" y="285" font-weight="bold">0</text><text x="299" y="316">26/12</text><rect x="339" y="293" width="24" height="2" rx="5" fill="#f9dca1"/><text x="351" y="285" font-weight="bold">0</text><text x="351" y="316">27/12</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="682" viewBox="0 0 390 341" role="img" aria-labelledby="name">
+<title id="name">Commits no ano</title>
+<defs><linearGradient id="noite" x2="0" y2="1"><stop stop-color="#151f40"/><stop offset="1" stop-color="#435472"/></linearGradient></defs>
+<path fill="url(#noite)" d="M0 0H390V331Q390 341 380 341H10Q0 341 0 331Z"/>
+<circle cx="348" cy="40" r="22" fill="#ffdfaa"/>
+<path fill="#394968" d="M265 78L341 43L351 43L375 60L390 49V78Z"/>
+<path fill="#243253" d="M0 331V234L93 196L188 211L266 193L390 218V331Q390 341 380 341H10Q0 341 0 331Z"/>
+<text x="18" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">Commits no ano</text>
+<text x="228" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#ffab89">317</text>
+<text x="18" y="62" font-family="Arial,sans-serif" font-size="14" fill="#fbefd7">Últimos 12 meses · 28/12/2025 a 27/12/2026</text>
+<path d="M19 165H371 M19 133H371 M19 100H371" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>
+<path d="M19 299H371 M19 267H371 M19 234H371" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="14">
+<g><title>28/12/2025 a 27/01/2026 · 0</title>
+<path d="M28 165h24" stroke="#adb8cb" stroke-width="2"/>
+<text x="40" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
+<text x="40" y="188" fill="#ffefd8">27/01</text></g>
+<g><title>28/01/2026 a 27/02/2026 · 0</title>
+<path d="M90 165h24" stroke="#adb8cb" stroke-width="2"/>
+<text x="102" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
+<text x="102" y="188" fill="#ffefd8">27/02</text></g>
+<g><title>28/02/2026 a 27/03/2026 · 4</title>
+<rect x="151" y="162" width="26" height="3" rx="1.5" fill="#f9dca1"/>
+<text x="164" y="153" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">4</text>
+<text x="164" y="188" fill="#ffefd8">27/03</text></g>
+<g><title>28/03/2026 a 27/04/2026 · 0</title>
+<path d="M214 165h24" stroke="#adb8cb" stroke-width="2"/>
+<text x="226" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
+<text x="226" y="188" fill="#ffefd8">27/04</text></g>
+<g><title>28/04/2026 a 27/05/2026 · 45</title>
+<rect x="275" y="149" width="26" height="16" rx="7" fill="#f9dca1"/>
+<path d="M275 155h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M280 149h16 M280 165h16" stroke="#111831" stroke-width="3"/>
+<text x="288" y="140" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">45</text>
+<text x="288" y="188" fill="#ffefd8">27/05</text></g>
+<g><title>28/05/2026 a 27/06/2026 · 186</title>
+<rect x="337" y="100" width="26" height="65" rx="7" fill="#ff7766"/>
+<path d="M337 106h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 113h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 120h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 127h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 134h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 141h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 148h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M337 155h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M342 100h16 M342 165h16" stroke="#111831" stroke-width="3"/>
+<text x="350" y="91" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">186</text>
+<text x="350" y="188" fill="#ffefd8">27/06</text></g>
+<g><title>28/06/2026 a 27/07/2026 · 6</title>
+<rect x="27" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
+<text x="40" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">6</text>
+<text x="40" y="322" fill="#ffefd8">27/07</text></g>
+<g><title>28/07/2026 a 27/08/2026 · 0</title>
+<path d="M90 299h24" stroke="#adb8cb" stroke-width="2"/>
+<text x="102" y="290" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
+<text x="102" y="322" fill="#ffefd8">27/08</text></g>
+<g><title>28/08/2026 a 27/09/2026 · 6</title>
+<rect x="151" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
+<text x="164" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">6</text>
+<text x="164" y="322" fill="#ffefd8">27/09</text></g>
+<g><title>28/09/2026 a 27/10/2026 · 52</title>
+<rect x="213" y="281" width="26" height="18" rx="7" fill="#f9dca1"/>
+<path d="M213 287h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M213 294h26" stroke="#a14036" stroke-opacity=".4"/>
+<path d="M218 281h16 M218 299h16" stroke="#111831" stroke-width="3"/>
+<text x="226" y="272" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">52</text>
+<text x="226" y="322" fill="#ffefd8">27/10</text></g>
+<g><title>28/10/2026 a 27/11/2026 · 7</title>
+<rect x="275" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
+<text x="288" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">7</text>
+<text x="288" y="322" fill="#ffefd8">27/11</text></g>
+<g><title>28/11/2026 a 27/12/2026 · 11</title>
+<rect x="337" y="295" width="26" height="4" rx="2.0" fill="#f9dca1"/>
+<text x="350" y="286" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">11</text>
+<text x="350" y="322" fill="#ffefd8">27/12</text></g>
+</g></svg>
