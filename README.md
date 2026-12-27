@@ -1,17 +1,18 @@
 <img src="./assets/sol-nascente.svg" width="100%" alt="João Victor Miranda e Gengar entre o Monte Fuji e as cerejeiras ao nascer do sol" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:joaovictor10_miranda@hotmail.com"><strong>E-mail</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.lumeartech.com.br/"><strong>Lumear</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/miranda-1?tab=repositories"><strong>Repositórios</strong></a>
+  <a href="https://www.instagram.com/mirandajvss/" title="Instagram · @mirandajvss"><img src="./assets/social/instagram.svg" width="40" height="40" alt="Instagram" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a" title="LinkedIn"><img src="./assets/social/linkedin.svg" width="40" height="40" alt="LinkedIn" /></a> &nbsp;
+  <a href="mailto:joaovictor10_miranda@hotmail.com" title="E-mail"><img src="./assets/social/email.svg" width="40" height="40" alt="E-mail" /></a> &nbsp;
+  <a href="https://www.lumeartech.com.br/" title="Lumear"><img src="./assets/social/lumear.svg" width="40" height="40" alt="Lumear" /></a> &nbsp;
+  <a href="https://github.com/miranda-1?tab=repositories" title="Repositórios"><img src="./assets/social/github.svg" width="40" height="40" alt="Repositórios" /></a>
 </p>
 
 Sou **João Victor Miranda Sacco**, desenvolvedor em Campo Grande, MS. Estudo Ciência da Computação e faço estágio na Prefeitura, onde trabalho com dados e painéis de indicadores.
 
 <picture>
-  <source media="(max-width: 780px)" srcset="./assets/projetos-mobile.svg" />
-  <img src="./assets/projetos.svg" width="100%" alt="O que estou construindo. Kopague, memória pessoal local. Lumear Código e Forma, sistemas e impressão 3D. SEMADES.IA, protótipo de assistente para serviços municipais. AQR, comparação de documentos." />
+  <source media="(max-width: 780px)" srcset="./assets/projetos-mobile.svg?v=2" />
+  <img src="./assets/projetos.svg?v=2" width="100%" alt="O que estou construindo. Kopague, memória pessoal local. Lumear Código e Forma, sistemas e impressão 3D. SEMADES.IA, protótipo de assistente para serviços municipais. AQR, comparação de documentos." />
 </picture>
 
 <details>
