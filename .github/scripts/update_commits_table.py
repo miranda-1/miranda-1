@@ -82,7 +82,7 @@ def summary(days):
     unit = "contribuição" if total == 1 else "contribuições"
     alt = f"Atividade no GitHub. {total} {unit} em {active} de 14 dias, de {period}."
     rows = "\n".join(f"| {d:%d/%m/%Y} | {n} |" for d, n in days)
-    return (f'<img src="./assets/atividade.svg" width="100%" alt="{alt}" />\n\n'
+    return (f'<img src="./assets/lanternas.svg" width="100%" alt="{alt}" />\n\n'
             '<details>\n<summary>Ver contribuições por dia</summary>\n\n'
             f'{total} {unit} em {active} de 14 dias · {period}\n\n'
             f'| Data | Contribuições |\n| --- | ---: |\n{rows}\n\n</details>')
@@ -96,7 +96,7 @@ def update(calendar, today, readme):
     before, _, rest = text.partition(START)
     after = rest.partition(END)[2]
     updated = before + START + "\n\n" + summary(days) + "\n\n" + END + after
-    (readme.parent / "assets" / "atividade.svg").write_text(skyline(days), encoding="utf-8")
+    (readme.parent / "assets" / "lanternas.svg").write_text(skyline(days), encoding="utf-8")
     readme.write_text(updated, encoding="utf-8")
 
 

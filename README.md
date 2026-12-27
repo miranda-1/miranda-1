@@ -1,4 +1,4 @@
-<img src="./assets/miranda.svg" width="100%" alt="João Victor Miranda e Gengar entre o Monte Fuji e as cerejeiras ao nascer do sol" />
+<img src="./assets/sol-nascente.svg" width="100%" alt="João Victor Miranda e Gengar entre o Monte Fuji e as cerejeiras ao nascer do sol" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-miranda-sacco-8853a437a"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -79,7 +79,7 @@ Neste protótipo acadêmico em **React e TypeScript**, o painel simula o monitor
 
 <!--ACTIVITY:START-->
 
-<img src="./assets/atividade.svg" width="100%" alt="Atividade no GitHub. 506 contribuições em 10 de 14 dias, de 14/12 a 27/12/2026." />
+<img src="./assets/lanternas.svg" width="100%" alt="Atividade no GitHub. 506 contribuições em 10 de 14 dias, de 14/12 a 27/12/2026." />
 
 <details>
 <summary>Ver contribuições por dia</summary>
