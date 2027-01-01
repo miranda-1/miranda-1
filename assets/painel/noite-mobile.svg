@@ -7,33 +7,33 @@
 <path fill="#243253" d="M0 331V234L93 196L188 211L266 193L390 218V331Q390 341 380 341H10Q0 341 0 331Z"/>
 <text x="18" y="34" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fbefd7">Commits no ano</text>
 <text x="228" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#ffab89">317</text>
-<text x="18" y="62" font-family="Arial,sans-serif" font-size="14" fill="#fbefd7">Últimos 12 meses · 01/01/2026 a 31/12/2026</text>
+<text x="18" y="62" font-family="Arial,sans-serif" font-size="14" fill="#fbefd7">Últimos 12 meses · 02/01/2026 a 01/01/2027</text>
 <path d="M19 165H371 M19 133H371 M19 100H371" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>
 <path d="M19 299H371 M19 267H371 M19 234H371" stroke="#fff0d6" stroke-opacity=".16" stroke-dasharray="4 6"/>
 <g text-anchor="middle" font-family="Arial,sans-serif" font-size="14">
-<g><title>01/01/2026 a 31/01/2026 · 0</title>
+<g><title>02/01/2026 a 01/02/2026 · 0</title>
 <path d="M28 165h24" stroke="#adb8cb" stroke-width="2"/>
 <text x="40" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
-<text x="40" y="188" fill="#ffefd8">31/01</text></g>
-<g><title>01/02/2026 a 28/02/2026 · 0</title>
+<text x="40" y="188" fill="#ffefd8">01/02</text></g>
+<g><title>02/02/2026 a 01/03/2026 · 0</title>
 <path d="M90 165h24" stroke="#adb8cb" stroke-width="2"/>
 <text x="102" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
-<text x="102" y="188" fill="#ffefd8">28/02</text></g>
-<g><title>01/03/2026 a 31/03/2026 · 4</title>
+<text x="102" y="188" fill="#ffefd8">01/03</text></g>
+<g><title>02/03/2026 a 01/04/2026 · 4</title>
 <rect x="151" y="162" width="26" height="3" rx="1.5" fill="#f9dca1"/>
 <text x="164" y="153" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">4</text>
-<text x="164" y="188" fill="#ffefd8">31/03</text></g>
-<g><title>01/04/2026 a 30/04/2026 · 0</title>
+<text x="164" y="188" fill="#ffefd8">01/04</text></g>
+<g><title>02/04/2026 a 01/05/2026 · 0</title>
 <path d="M214 165h24" stroke="#adb8cb" stroke-width="2"/>
 <text x="226" y="156" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
-<text x="226" y="188" fill="#ffefd8">30/04</text></g>
-<g><title>01/05/2026 a 31/05/2026 · 45</title>
+<text x="226" y="188" fill="#ffefd8">01/05</text></g>
+<g><title>02/05/2026 a 01/06/2026 · 45</title>
 <rect x="275" y="150" width="26" height="15" rx="7" fill="#f9dca1"/>
 <path d="M275 156h26" stroke="#a14036" stroke-opacity=".4"/>
 <path d="M280 150h16 M280 165h16" stroke="#111831" stroke-width="3"/>
 <text x="288" y="141" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">45</text>
-<text x="288" y="188" fill="#ffefd8">31/05</text></g>
-<g><title>01/06/2026 a 30/06/2026 · 189</title>
+<text x="288" y="188" fill="#ffefd8">01/06</text></g>
+<g><title>02/06/2026 a 01/07/2026 · 189</title>
 <rect x="337" y="100" width="26" height="65" rx="7" fill="#ff7766"/>
 <path d="M337 106h26" stroke="#a14036" stroke-opacity=".4"/>
 <path d="M337 113h26" stroke="#a14036" stroke-opacity=".4"/>
@@ -45,32 +45,32 @@
 <path d="M337 155h26" stroke="#a14036" stroke-opacity=".4"/>
 <path d="M342 100h16 M342 165h16" stroke="#111831" stroke-width="3"/>
 <text x="350" y="91" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">189</text>
-<text x="350" y="188" fill="#ffefd8">30/06</text></g>
-<g><title>01/07/2026 a 31/07/2026 · 3</title>
+<text x="350" y="188" fill="#ffefd8">01/07</text></g>
+<g><title>02/07/2026 a 01/08/2026 · 3</title>
 <rect x="27" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
 <text x="40" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">3</text>
-<text x="40" y="322" fill="#ffefd8">31/07</text></g>
-<g><title>01/08/2026 a 31/08/2026 · 0</title>
+<text x="40" y="322" fill="#ffefd8">01/08</text></g>
+<g><title>02/08/2026 a 01/09/2026 · 0</title>
 <path d="M90 299h24" stroke="#adb8cb" stroke-width="2"/>
 <text x="102" y="290" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">0</text>
-<text x="102" y="322" fill="#ffefd8">31/08</text></g>
-<g><title>01/09/2026 a 30/09/2026 · 6</title>
+<text x="102" y="322" fill="#ffefd8">01/09</text></g>
+<g><title>02/09/2026 a 01/10/2026 · 6</title>
 <rect x="151" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
 <text x="164" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">6</text>
-<text x="164" y="322" fill="#ffefd8">30/09</text></g>
-<g><title>01/10/2026 a 31/10/2026 · 52</title>
+<text x="164" y="322" fill="#ffefd8">01/10</text></g>
+<g><title>02/10/2026 a 01/11/2026 · 52</title>
 <rect x="213" y="281" width="26" height="18" rx="7" fill="#f9dca1"/>
 <path d="M213 287h26" stroke="#a14036" stroke-opacity=".4"/>
 <path d="M213 294h26" stroke="#a14036" stroke-opacity=".4"/>
 <path d="M218 281h16 M218 299h16" stroke="#111831" stroke-width="3"/>
 <text x="226" y="272" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">52</text>
-<text x="226" y="322" fill="#ffefd8">31/10</text></g>
-<g><title>01/11/2026 a 30/11/2026 · 7</title>
+<text x="226" y="322" fill="#ffefd8">01/11</text></g>
+<g><title>02/11/2026 a 01/12/2026 · 7</title>
 <rect x="275" y="296" width="26" height="3" rx="1.5" fill="#f9dca1"/>
 <text x="288" y="287" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">7</text>
-<text x="288" y="322" fill="#ffefd8">30/11</text></g>
-<g><title>01/12/2026 a 31/12/2026 · 11</title>
+<text x="288" y="322" fill="#ffefd8">01/12</text></g>
+<g><title>02/12/2026 a 01/01/2027 · 11</title>
 <rect x="337" y="295" width="26" height="4" rx="2.0" fill="#f9dca1"/>
 <text x="350" y="286" font-size="14" fill="#fff6e9" stroke="#192346" stroke-width="3" paint-order="stroke" font-weight="bold">11</text>
-<text x="350" y="322" fill="#ffefd8">31/12</text></g>
+<text x="350" y="322" fill="#ffefd8">01/01</text></g>
 </g></svg>
